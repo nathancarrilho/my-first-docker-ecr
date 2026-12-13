@@ -1,5 +1,9 @@
 # My First Docker + Amazon ECR
 
+## 📚 Related Article
+
+📝 [From Local Docker to Amazon ECR: A Hands-on Beginner's Guide](https://builder.aws.com/content/3NQF6gSHRdXdYNq7fELt4H5E1WU/from-docker-to-amazon-ecr-understanding-the-journey-of-a-containerized-application)
+
 **From your local machine to AWS!**
 
 Learn the fundamentals of Docker and Amazon Elastic Container Registry (Amazon ECR) through this hands-on project.
